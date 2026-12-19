@@ -30,7 +30,17 @@ p{font-size:1.12rem;line-height:1.6}
 .print,.strip,.camera,.iced-coffee{position:absolute}
 .print{width:76%;right:5%;top:3%;transform:rotate(5deg);padding:2.6% 2.6% 0}
 img{display:block;width:100%;object-fit:cover}
-.print img{aspect-ratio:.98;object-position:34% center}
+.portrait-frame {
+  position: relative;
+  aspect-ratio: .98;
+  overflow: hidden;
+}
+.portrait-frame img {
+  position: absolute;
+  width: 150%;
+  left: -28%;
+  top: -43%;
+}
 .print span{display:block;font:600 clamp(23px,2.5vw,39px)/2 Caveat;text-align:center;transform:rotate(-3deg);color:var(--blue)}
 .strip{width:29%;left:1%;bottom:3%;transform:rotate(-11deg);padding:1.4%;display:grid;gap:7px}
 .strip img{aspect-ratio:.94}
